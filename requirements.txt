@@ -1,0 +1,14 @@
+streamlit
+python-dotenv
+pandas
+SQLAlchemy
+mysql-connector-python
+langchain
+langchain-community
+langchain-core
+langchain-groq
+langgraph
+plotly
+openpyxl
+xlrd
+tabulate
